@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Beauty Assistant</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="chat-header">
+        💄 Glow Beauty Assistant
+    </div>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="bot-message">
+            Hello Beautiful! 💕<br><br>
+            I can help with:
+            <ul>
+                <li>Makeup Products</li>
+                <li>Skin Type Suggestions</li>
+                <li>Beauty Tips</li>
+                <li>Skincare Routines</li>
+                <li>Foundation Matching</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="input-area">
+        <input
+            type="text"
+            id="userInput"
+            placeholder="Ask about makeup, skincare..."
+        >
+
+        <button onclick="sendMessage()">
+            Send
+        </button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

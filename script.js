@@ -1,4 +1,4 @@
-const API_KEY = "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";
+const API_KEY = "";
 
 const chatBox = document.getElementById("chatBox");
 const userInput = document.getElementById("userInput");
